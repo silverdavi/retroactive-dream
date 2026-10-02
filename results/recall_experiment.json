@@ -1,0 +1,68 @@
+{
+  "n_open": 125,
+  "n_checklist": 116,
+  "open_any_animal": [
+    41,
+    0.328,
+    0.2518983564500454,
+    0.41435850468797214
+  ],
+  "checklist_any_animal": [
+    86,
+    0.7413793103448276,
+    0.6548629844406985,
+    0.8124204964207052
+  ],
+  "rho_open": 0.8902293717647076,
+  "rho_checklist": 0.6625472637460089,
+  "n_named_species": 130,
+  "permutation_p_one_sided": 0.013998600139986002,
+  "n_permutations": 10000,
+  "checklist_species_counts": {
+    "dog": 36,
+    "cat": 16,
+    "snake": 15,
+    "bird": 13,
+    "horse": 9,
+    "spider": 6,
+    "elephant": 4,
+    "penguin": 2,
+    "lion": 2,
+    "fish": 1,
+    "zebra": 1,
+    "squirrel": 1,
+    "rabbit": 1,
+    "cockroach": 1,
+    "shark": 1,
+    "wolf": 1,
+    "whale": 1
+  },
+  "age_mean": 30.780082987551868,
+  "age_sd": 10.023585602289117,
+  "age_min": 18,
+  "age_max": 60,
+  "collection_dates": [
+    "2023-04-04",
+    "2023-04-12"
+  ],
+  "screening_no": 13,
+  "excluding_screening_no": {
+    "n_open": 119,
+    "n_checklist": 109,
+    "open_any_animal": [
+      38,
+      0.31932773109243695,
+      0.2423382718811776,
+      0.40761744344652884
+    ],
+    "checklist_any_animal": [
+      79,
+      0.7247706422018348,
+      0.6343560426173238,
+      0.7998809763544028
+    ],
+    "rho_open": 0.8717945230904244,
+    "rho_checklist": 0.6625472637460089,
+    "permutation_p_one_sided": 0.0331966803319668
+  }
+}

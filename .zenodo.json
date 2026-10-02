@@ -1,0 +1,10 @@
+{
+  "title": "The retroactive dream: data and code",
+  "upload_type": "software",
+  "description": "Data and analysis code for the paper 'The retroactive dream: dream content constructed after waking': a de-identified online recall experiment (n = 241), DreamBank animal-content summaries (69 series), and the published rates plotted in the paper.",
+  "creators": [
+    { "name": "Silver, David H.", "orcid": "0000-0002-3071-304X", "affiliation": "Remiza, Poughkeepsie, NY, USA" }
+  ],
+  "license": "MIT",
+  "keywords": ["dream recall", "dream reports", "reconstructive memory", "DreamBank"]
+}
