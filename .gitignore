@@ -3,3 +3,12 @@ results/*.parquet
 figures/assets/
 __pycache__/
 .DS_Store
+.venv/
+refs/to-cite/
+refs/style-exemplars/
+paper_source/
+paper_source_concog_submitted/
+submission/
+refs/
+notes/
+PAPER_PLAN.md
